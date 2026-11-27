@@ -8,11 +8,11 @@ Data={'S/N':[1,2,3,4,5,6],
 'Score':[40,20,60,70,45,90],
 'Grade':['E','F','B','A','D','A']
 }
-df=DataFrame (Data)
+df=pdDataFrame (Data)
 print(df)
 #print the statistical parameters
 print('mean',df['Score']pd.mean())
-print ('mode',df['Score'].mode())
+print ('mode',df['Score']pd.mode())
 print('standard deviation',df['Score']pd.std())
-print('the maximum score',df['score']pd.max())
+print('the maximum score',df['Score']pd.max())
 print ('meadian',df['Score']pd.meadian())
